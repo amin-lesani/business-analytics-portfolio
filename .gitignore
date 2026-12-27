@@ -1,0 +1,22 @@
+# Local Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Local OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentials and private data must never be committed
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+private-data/
+raw-data/
