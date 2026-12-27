@@ -8,6 +8,7 @@ I am interested in turning data into actionable business insights and building s
 
 | Project | Business or technical question | Methods and outputs |
 | --- | --- | --- |
+| [Atishahr Corporate Website Redesign](projects/atishahr-website/) | Corporate web design and content management | WordPress, Elementor, responsive design, SEO; professional website project |
 | [European Online Sports Goods Market Analysis](projects/european-market-analysis/) | Which markets deserve further investigation? | Eurostat, Power BI, Python; runnable ranking analysis with tests |
 | [Statistical Modeling and Decision Support](projects/statistical-modeling/) | How can models support cost and business decisions under uncertainty? | OLS, Bayesian regression, interaction analysis; case-study summary |
 | [Telecom Customer Churn: Literature Review](projects/telecom-churn-literature-review/) | What makes churn prediction useful for retention decisions? | Critical ML research review; no trained model claimed |
@@ -30,7 +31,7 @@ See the [case study](projects/european-market-analysis/) for source attribution,
 
 - **Analytics:** market research, statistical modeling, business intelligence, data visualization, digital analytics
 - **Tools used in projects:** Power BI, Python, Google Analytics, Figma
-- **Web development:** HTML5, CSS, JavaScript, jQuery
+- **Web development:** HTML5, CSS, JavaScript, jQuery, WordPress, Elementor
 - **Current learning:** Python programming, applied machine learning and reproducible analysis
 - **Professional background:** IT, e-commerce, digital marketing and business development
 
@@ -42,6 +43,6 @@ See the [case study](projects/european-market-analysis/) for source attribution,
 
 ## Portfolio integrity
 
-Case studies distinguish individual and collaborative coursework from independent reproductions and published research. Original assessment solutions, restricted course datasets, personal information and confidential client materials are excluded. The runnable market-analysis code is an AI-assisted portfolio reproduction, not the original Power BI coursework. Additional independent projects will be added as my skills develop.
+Case studies distinguish professional projects, individual and collaborative coursework, independent reproductions, and published research. Original assessment solutions, restricted course datasets, personal information and confidential client materials are excluded. The runnable market-analysis code is an AI-assisted portfolio reproduction, not the original Power BI coursework. Additional independent projects will be added as my skills develop.
 
 [LinkedIn](https://www.linkedin.com/in/amin-lesani)
